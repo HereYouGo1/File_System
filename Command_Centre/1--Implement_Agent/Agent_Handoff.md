@@ -243,6 +243,7 @@ Update Agent_Handoff.md at the END of your agent session, before any handoff to 
    - Ensure documentation is thorough and accurate
    - Only skip this step if you're over 175k tokens or 87.5% of context window used
    - **Important:** Most agents will have 100k+ tokens available - verification is required in the vast majority of cases
+   - **Important:** This is NOT meant to be a victory lap or a pat on the back. The intent here is find areas you might have made mistakes in, or left ambiguous, were done with less than perfect quality, and any gaps you might have left, whether they be created by you, or simply ones that you spotted along the way
 3. Update Task_Subtask_List.md checkboxes for completed items
 4. Update Section 2 (Current Progress Notes) in Agent_Handoff.md
 5. Update Section 3 (Context Filepaths) if any files were created/changed
