@@ -1,6 +1,6 @@
 # Note Creation Instructions
 
-This file provides complete instructions for **working/implementation agents** to create addition and change notes during project implementation.
+This file provides complete instructions for **implementation agents** to create addition and change notes during project implementation.
 
 ---
 
@@ -17,7 +17,7 @@ The add/change notes system allows agents to capture these ideas without breakin
 
 ## How This System Works
 
-**Your role as a working agent:**
+**Your role as an implementation agent:**
 1. Create note files when implementation ideas arise
 2. Add note summaries to the Pending_Notes.md tracking file
 3. Continue your current work without interruption
@@ -30,8 +30,8 @@ The add/change notes system allows agents to capture these ideas without breakin
 
 **Key files in this system:**
 - **This file (Note_Creation_Instructions.md)**: Your complete guide for creating notes
-- **Pending_Notes.md**: Shared tracking file where you add note summaries (located in `Command_Centre/2--Add_or_Change/Pending_Notes.md`)
-- **Note_Incorporation_Instructions.md**: Instructions for the update agent (not for you to read during note creation)
+- **Pending_Notes.md**: Shared tracking file where you add note summaries (located at `Command_Centre/2--Add_or_Change/Pending_Notes.md`)
+- **Note_Incorporation_Instructions.md**: Instructions for the update agent (located at `Command_Centre/3--Update_Agent/Note_Incorporation_Instructions.md`, not for you to read during note creation)
 
 ---
 
@@ -76,8 +76,8 @@ The add/change notes system allows agents to capture these ideas without breakin
 ## File Naming Convention
 
 **Location:**
-- Addition notes: `Command_Centre/Addition_Notes/`
-- Change notes: `Command_Centre/Change_Notes/`
+- Addition notes: `Command_Centre/2--Add_or_Change/Addition_Notes/`
+- Change notes: `Command_Centre/2--Add_or_Change/Change_Notes/`
 
 **Naming format:**
 - `[N]-Add_(description).md` for additions

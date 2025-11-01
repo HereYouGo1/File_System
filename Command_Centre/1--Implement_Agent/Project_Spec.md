@@ -2,7 +2,7 @@
 
 ## Document Purpose
 
-This guide instructs you on how to create the `Planning_Project_Instructions.md` file. That document will be written **for agents**, not for the user. It will transform agents into project planning experts by incorporating proven analysis principles throughout every workflow phase.
+This guide instructs you on how to create the `Planning_Project_Instructions.md` file (to be created at `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/1--Implement_Agent/Planning_Project_Instructions.md`). That document will be written **for agents**, not for the user. It will transform agents into project planning experts by incorporating proven analysis principles throughout every workflow phase.
 
 ---
 
@@ -142,7 +142,7 @@ Treat the agent as a precise instruction follower rather than a creative problem
 
 ### What Planning_Project_Instructions.md Must Contain
 
-The `Planning_Project_Instructions.md` document you create must:
+The `Planning_Project_Instructions.md` document you create (at `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/1--Implement_Agent/Planning_Project_Instructions.md`) must:
 
 1. **Incorporate Analysis Principles Throughout**
    - Apply the 8 core principles (listed above) to every workflow section where applicable
@@ -606,7 +606,7 @@ The Specification document's SECONDARY purpose is to be forward-looking:
 
    All of these are based on dependency-based requirements that cascade to give EVERYTHING the agent will need from start to finish.
 
-2. Use the instructions from `/Users/chrishamlin/CodingProjects/Insure_MCP/Command_Centre/Task_List_Update_Instructions.md`
+2. Use the instructions from `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/1--Implement_Agent/Project_Spec.md`
    - Alter these instructions to incorporate information from:
      - Summary
      - PRD
@@ -648,7 +648,7 @@ Each document must contain sufficient information to create the next document in
 
 ## Implementation Notes for Agent Creating Planning_Project_Instructions.md
 
-When you create the `Planning_Project_Instructions.md` file:
+When you create the `Planning_Project_Instructions.md` file (at `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/1--Implement_Agent/Planning_Project_Instructions.md`):
 
 1. **Structure each workflow section with:**
    - Clear objectives

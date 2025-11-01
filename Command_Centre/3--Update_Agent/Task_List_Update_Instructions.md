@@ -35,7 +35,7 @@ The update agent is invoked by the user when:
 
 1. **Read Pending_Notes.md and Note_Incorporation_Instructions.md**
    - Read Pending_Notes.md (located at `Command_Centre/2--Add_or_Change/Pending_Notes.md`) to get the list of all notes to be incorporated
-   - Read Note_Incorporation_Instructions.md (located at `Command_Centre/2--Add_or_Change/Note_Incorporation_Instructions.md`) to understand note structure, quality expectations, and file naming conventions
+   - Read Note_Incorporation_Instructions.md (located at `Command_Centre/3--Update_Agent/Note_Incorporation_Instructions.md`) to understand note structure, quality expectations, and file naming conventions
    - Identify all pending notes and any noted conflicts from Pending_Notes.md
 
 2. **If contradictions exist between notes:**
@@ -142,8 +142,8 @@ The update agent is invoked by the user when:
 
 7. **Add filepath references to relevant notes:**
    - In the task/subtask list, include note filepaths for context
-   - Format: "Reference: See Command_Centre/Addition_Notes/[N]-Add_description.md for details"
-   - This allows the working agent to read the original note when they reach that task
+   - Format: "Reference: See Command_Centre/2--Add_or_Change/Addition_Notes/[N]-Add_description.md for details"
+   - This allows the implementation agent to read the original note when they reach that task
 
 8. **Update task numbers and dependencies:**
    - If insertions change task numbering, update all references
@@ -269,7 +269,7 @@ Remember the working principle from CLAUDE.md:
    - Keep pending list accurate
    - Delete incorporated notes completely
    - Update Agent_Handoff.md when its content is affected
-   - Leave clear notes for working agents
+   - Leave clear notes for implementation agents
 
 ---
 
@@ -278,7 +278,7 @@ Remember the working principle from CLAUDE.md:
 
 ### Case 1: Note Already Implemented
 
-If working agents have already implemented a note's idea:
+If implementation agents have already implemented a note's idea:
 
 **How to identify:**
 - Check Task_Subtask_List.md for checked-off items that match the note's description
@@ -343,7 +343,7 @@ Use this checklist when performing update agent work:
   - [ ] Identify implementation point
   - [ ] Plan downstream impacts
 - [ ] Insert notes into Task_Subtask_List.md with full dependency ordering
-- [ ] Add filepath references for working agents
+- [ ] Add filepath references for implementation agents
 - [ ] Update task numbers and dependencies across entire plan
 - [ ] Delete incorporated note files from filesystem
 - [ ] Remove incorporated notes from Pending_Notes.md
@@ -353,7 +353,7 @@ Use this checklist when performing update agent work:
 
 ## Notes
 
-- The update agent is a SEPARATE agent from working agents
+- The update agent is a SEPARATE agent from implementation agents
 - User decides whether to use fresh session after conflict resolution based on token estimate
 - Priority determination is update agent's responsibility (not user's)
 - Always maintain dependency ordering for ALL tasks (existing + new) when incorporating notes

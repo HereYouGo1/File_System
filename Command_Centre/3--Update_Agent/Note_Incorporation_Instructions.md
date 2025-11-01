@@ -1,12 +1,12 @@
 # Note Incorporation Instructions
 
-This file provides context and guidance for **update agents** to understand and process addition and change notes created by working/implementation agents.
+This file provides context and guidance for **update agents** to understand and process addition and change notes created by implementation agents.
 
 ---
 
 ## Purpose
 
-Working/implementation agents create note files during development to capture implementation ideas without interrupting their workflow. As the update agent, your role is to:
+Implementation agents create note files during development to capture implementation ideas without interrupting their workflow. As the update agent, your role is to:
 - Review pending notes in Pending_Notes.md
 - Understand the nature and structure of each note
 - Incorporate approved notes into the Task_Subtask_List.md
@@ -36,7 +36,7 @@ Working/implementation agents create note files during development to capture im
 
 ## Understanding Note Types
 
-Working agents create two types of notes:
+Implementation agents create two types of notes:
 
 ### Addition Notes
 **Nature:** Ideas that can be slotted into the plan without altering existing project state.
@@ -71,8 +71,8 @@ Working agents create two types of notes:
 ## Understanding Note File Locations and Naming
 
 **File locations:**
-- Addition notes: `Command_Centre/Addition_Notes/`
-- Change notes: `Command_Centre/Change_Notes/`
+- Addition notes: `Command_Centre/2--Add_or_Change/Addition_Notes/`
+- Change notes: `Command_Centre/2--Add_or_Change/Change_Notes/`
 
 **Naming convention:**
 - Format: `[N]-Add_(description).md` or `[N]-Change_(description).md`
@@ -89,7 +89,7 @@ Working agents create two types of notes:
 
 ## Understanding Note Structure
 
-Every note file created by working agents MUST contain four sections:
+Every note file created by implementation agents MUST contain four sections:
 
 ### 1. Detailed Description
 **What it contains:**
@@ -109,14 +109,14 @@ Every note file created by working agents MUST contain four sections:
 
 **What to look for:** Compelling justification that helps you determine priority level.
 
-### 3. Conflicts
+### 3. Conflicts/Contradictions
 **What it contains:**
 - Analysis of whether this conflicts with other pending notes
 - Identification of conflicting notes (if any)
 - Recommendation for resolution (if conflicts exist)
 - "No conflicts identified" (if no conflicts)
 
-**What to look for:** Accuracy of conflict identification. The working agent checked Pending_Notes.md, but you should verify during your conflict resolution step.
+**What to look for:** Accuracy of conflict identification. The implementation agent checked Pending_Notes.md, but you should verify during your conflict resolution step.
 
 ### 4. Implementation Point
 **What it contains:**
@@ -125,13 +125,13 @@ Every note file created by working agents MUST contain four sections:
 - Dependencies on other tasks or notes
 - Suggested ordering relative to other work
 
-**What to look for:** Clear guidance on where to insert this in Task_Subtask_List.md. The working agent's recommendation helps, but you make the final priority determination.
+**What to look for:** Clear guidance on where to insert this in Task_Subtask_List.md. The implementation agent's recommendation helps, but you make the final priority determination.
 
 ---
 
 ## Note Quality Expectations
 
-Working agents are instructed to create notes that meet these standards:
+Implementation agents are instructed to create notes that meet these standards:
 
 **Description quality:**
 - Another agent should be able to implement from the description alone
@@ -143,7 +143,7 @@ Working agents are instructed to create notes that meet these standards:
 
 **Conflict analysis quality:**
 - Based on Pending_Notes.md and existing context
-- Working agents do NOT read additional files to check conflicts
+- Implementation agents do NOT read additional files to check conflicts
 - You verify and resolve conflicts as part of your workflow
 
 **Implementation point quality:**
@@ -151,7 +151,7 @@ Working agents are instructed to create notes that meet these standards:
 - Should indicate priority level with reasoning
 - You make final priority determinations during incorporation
 
-**If notes are incomplete or unclear:** Working agents are instructed to ask users for clarification before creating notes, so incomplete notes should be rare. If you encounter unclear notes, you may need to ask the user for clarification during your incorporation process.
+**If notes are incomplete or unclear:** Implementation agents are instructed to ask users for clarification before creating notes, so incomplete notes should be rare. If you encounter unclear notes, you may need to ask the user for clarification during your incorporation process.
 
 ---
 
@@ -180,13 +180,13 @@ Working agents are instructed to create notes that meet these standards:
    - Remove incorporated note entries from Pending_Notes.md
    - Delete the actual note files from the filesystem
 
-**Important:** Pending_Notes.md is purely a tracking file, not an instruction file. Working agents add entries; you remove them after incorporation.
+**Important:** Pending_Notes.md is purely a tracking file, not an instruction file. Implementation agents add entries; you remove them after incorporation.
 
 ---
 
-## Working Agent Context (For Your Reference)
+## Implementation Agent Context (For Your Reference)
 
-**What working agents are instructed to do:**
+**What implementation agents are instructed to do:**
 - Create notes during development when ideas arise
 - Include all four required sections in each note
 - Check Pending_Notes.md for conflicts (using existing context only)
@@ -196,8 +196,8 @@ Working agents are instructed to create notes that meet these standards:
 **Why this matters to you:**
 - You can expect notes to follow the four-section structure
 - Conflict analysis is based on Pending_Notes.md only (not comprehensive file reads)
-- Working agents may recommend priorities, but you make final determinations
-- Notes are created to avoid interrupting working agents' momentum, so they rely on you to handle incorporation systematically
+- Implementation agents may recommend priorities, but you make final determinations
+- Notes are created to avoid interrupting implementation agents' momentum, so they rely on you to handle incorporation systematically
 
 ---
 
@@ -210,7 +210,7 @@ As the update agent incorporating notes:
 3. **Follow your workflow in Task_List_Update_Instructions.md** for step-by-step incorporation process
 4. **Read detailed note files** using filepaths from Pending_Notes.md
 5. **Verify conflicts** during your conflict resolution step
-6. **Determine final priorities** (working agents provide recommendations, you decide)
+6. **Determine final priorities** (implementation agents provide recommendations, you decide)
 7. **Incorporate notes into Task_Subtask_List.md** with proper dependency ordering
 8. **Update Pending_Notes.md** by removing incorporated entries
 9. **Delete incorporated note files** from the filesystem
@@ -224,7 +224,7 @@ From CLAUDE.md:
 
 **When incorporating notes:**
 - Read all note files completely to understand full context
-- Verify conflict analysis provided by working agents
+- Verify conflict analysis provided by implementation agents
 - Determine priorities based on project state and dependencies
 - Maintain proper dependency ordering for ALL tasks (existing + new)
 - Update Pending_Notes.md accurately after incorporation
@@ -236,7 +236,7 @@ From CLAUDE.md:
 
 - This file provides note-specific context for update agents
 - For complete workflow instructions, always refer to Task_List_Update_Instructions.md
-- Working agents use Note_Creation_Instructions.md (separate file)
+- Implementation agents use Note_Creation_Instructions.md (separate file)
 - Pending_Notes.md is the shared tracking file both agents reference
 - Note files are temporary - you delete them after incorporation
 

@@ -61,15 +61,15 @@ This document tracks all tasks and subtasks for creating the Planning_Project_In
 
 ---
 
-## **PHASE 2: IMPLEMENT RESEARCH INTO NEW_PROJECT_SETUP_FILES.MD**
-*Use research findings to enhance New_Project_Setup_Files.md by adding forward-looking guidance and comprehensive instructions for creating optimal documents.*
+## **PHASE 2: IMPLEMENT RESEARCH INTO Project_Spec.md**
+*Use research findings to enhance Project_Spec.md by adding forward-looking guidance and comprehensive instructions for creating optimal documents.*
 
 ### ☐ Task 4: Implement Forward-Looking Guidance into Step 7 (Summary Section)
 - **Description:** Add forward-looking guidance to Step 7 based on research findings. Ensure the Summary section explains what information should be included to optimally set up downstream documents (PRD, Architecture, Specification).
 - **Actions:**
   - [ ] Review research findings from Tasks 1, 2, and 3
   - [ ] Identify what the Summary needs to include to enable optimal PRD creation
-  - [ ] Add forward-looking guidance to Step 7 in New_Project_Setup_Files.md
+  - [ ] Add forward-looking guidance to Step 7 in Project_Spec.md
   - [ ] Ensure guidance doesn't change existing Step 7 content, only adds to it
   - [ ] Verify the guidance synergizes Summary with downstream documents
 - **Estimated tokens:** ~10-15k
@@ -151,7 +151,7 @@ This document tracks all tasks and subtasks for creating the Planning_Project_In
   - [ ] Set up master checklist templates for each workflow section
   - [ ] Ensure document structure follows hierarchical information architecture principle
 - **Estimated tokens:** ~10-15k
-- **Dependencies:** Phase 2 complete (New_Project_Setup_Files.md must be updated with research)
+- **Dependencies:** Phase 2 complete (Project_Spec.md must be updated with research)
 - **Status:** Not started
 
 ---
@@ -239,7 +239,7 @@ This document tracks all tasks and subtasks for creating the Planning_Project_In
 ### ☐ Task 12: Implement Step 8 (PRD Creation) with Master Checklist
 - **Description:** Implement Step 8 (PRD CREATION) in Planning_Project_Instructions.md using the comprehensive instructions created in Task 5, with the 8 Core Analysis Principles incorporated, examples provided, and master checklist including gap detection.
 - **Actions:**
-  - [ ] Transfer PRD creation instructions from updated New_Project_Setup_Files.md
+  - [ ] Transfer PRD creation instructions from updated Project_Spec.md
   - [ ] Ensure research context and document philosophy are included
   - [ ] Add guidance on extracting information from the Summary
   - [ ] Include instructions on what new analysis the PRD must perform
@@ -261,7 +261,7 @@ This document tracks all tasks and subtasks for creating the Planning_Project_In
 ### ☐ Task 13: Implement Step 9 (Project Architecture) with Master Checklist
 - **Description:** Implement Step 9 (PROJECT ARCHITECTURE DOCUMENT CREATION) in Planning_Project_Instructions.md using the comprehensive instructions created in Task 6, with the 8 Core Analysis Principles incorporated, examples provided, and master checklist including gap detection.
 - **Actions:**
-  - [ ] Transfer architecture instructions from updated New_Project_Setup_Files.md
+  - [ ] Transfer architecture instructions from updated Project_Spec.md
   - [ ] Ensure research context and document philosophy are included
   - [ ] Add guidance on extracting information from Summary and PRD
   - [ ] Include instructions on what new architectural analysis must be performed
@@ -283,7 +283,7 @@ This document tracks all tasks and subtasks for creating the Planning_Project_In
 ### ☐ Task 14: Implement Step 10 (Project Specification) with Master Checklist
 - **Description:** Implement Step 10 (PROJECT SPECIFICATION DOCUMENT CREATION) in Planning_Project_Instructions.md using the comprehensive instructions created in Task 7, with the 8 Core Analysis Principles incorporated, examples provided, and master checklist including gap detection.
 - **Actions:**
-  - [ ] Transfer specification instructions from updated New_Project_Setup_Files.md
+  - [ ] Transfer specification instructions from updated Project_Spec.md
   - [ ] Ensure research context and document philosophy are included
   - [ ] Add guidance on extracting information from Summary, PRD, and Architecture
   - [ ] Include instructions on what new specification-level analysis must be performed
@@ -326,7 +326,7 @@ This document tracks all tasks and subtasks for creating the Planning_Project_In
 ### ☐ Task 16: Final Comprehensive Review and Gap Detection
 - **Description:** Conduct a thorough review of the entire Planning_Project_Instructions.md document to ensure all requirements are met, all 8 Core Analysis Principles are properly incorporated, all master checklists include gap detection, and the document will transform agents into planning experts.
 - **Actions:**
-  - [ ] Review entire document for completeness against New_Project_Setup_Files.md requirements
+  - [ ] Review entire document for completeness against Project_Spec.md requirements
   - [ ] Verify all 11 workflow steps are comprehensive and actionable
   - [ ] Confirm all master checklists include gap detection as mandatory item
   - [ ] Check that all 8 Core Analysis Principles are incorporated throughout
@@ -350,7 +350,7 @@ This document tracks all tasks and subtasks for creating the Planning_Project_In
 
 - **Total Tasks:** 16
 - **Phase 1 Tasks:** 3 (Research PRD, Architecture, and Specification best practices)
-- **Phase 2 Tasks:** 4 (Implement research findings into New_Project_Setup_Files.md)
+- **Phase 2 Tasks:** 4 (Implement research findings into Project_Spec.md)
 - **Phase 3 Tasks:** 9 (Create complete Planning_Project_Instructions.md document)
 - **Estimated Total Tokens:** ~395-475k across all tasks
 - **Individual Task Range:** 10-40k tokens each (Tasks 9-14 are largest at 30-40k due to comprehensive instructions, examples, and checklists)

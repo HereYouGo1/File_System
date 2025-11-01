@@ -48,12 +48,12 @@ Project just initiated. First agent is setting up workflow documentation (Agent_
 - **What the next agent needs to do:**
   1. Review Task_Subtask_List.md Task 1 for complete requirements
   2. Conduct research on PRD best practices (core components, structure, industry standards)
-  3. Document findings for use in Phase 2 (implementation into New_Project_Setup_Files.md)
+  3. Document findings for use in Phase 2 (implementation into Project_Spec.md)
 
 ### Upcoming Tasks
 - **Task 2:** Research Project Architecture Document Best Practices (can be done in parallel with Task 1)
 - **Task 3:** Research Project Specification Document Best Practices (can be done in parallel with Tasks 1 & 2)
-- **Phase 2:** Implement research findings into New_Project_Setup_Files.md (Tasks 4-7)
+- **Phase 2:** Implement research findings into Project_Spec.md (Tasks 4-7)
 - **Phase 3:** Create Planning_Project_Instructions.md document (Tasks 8-16)
 
 ### Blockers/Issues
@@ -62,22 +62,30 @@ Project just initiated. First agent is setting up workflow documentation (Agent_
 ### Recent Decisions
 1. **Task Structure:** Created 3-phase approach with 16 tasks total. Phase 1 (research) tasks can run in parallel; Phase 2 and 3 tasks are sequential.
 2. **Token Estimates:** All tasks kept well under 100k token limit (10-40k each) to ensure completion within context windows with buffer for handoff documentation.
-3. **Research First Approach:** Decided to complete all research (Tasks 1-3) before implementing into New_Project_Setup_Files.md to ensure comprehensive understanding of document dependency chain.
+3. **Research First Approach:** Decided to complete all research (Tasks 1-3) before implementing into Project_Spec.md to ensure comprehensive understanding of document dependency chain.
 
 ---
 
 ## 3. Context Filepaths
 
 ### Source Specification Files
-- `/Users/chrishamlin/CodingProjects/File_System/New_Project_Setup_Files.md` - ✅ EXISTS - Complete specification for creating Planning_Project_Instructions.md
-- `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/New_Project_Prompt_(alter_template_each_project).md` - ✅ EXISTS - Initial prompt that kicked off this project
+- `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/1--Implement_Agent/Project_Spec.md` - ✅ EXISTS - Complete specification for creating Planning_Project_Instructions.md
+- `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/4--Startup_Agent/File_System_Init.md` - ✅ EXISTS - Initial prompt that kicked off this project
 
 ### Project Management Files
-- `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/Agent_Handoff/Agent_Handoff.md` - ✅ CREATED (Setup Phase) - Project context and handoff documentation
+- `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/1--Implement_Agent/Agent_Handoff.md` - ✅ CREATED (Setup Phase) - Project context and handoff documentation
 - `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/Task_Subtask_List.md` - ✅ CREATED (Setup Phase) - Complete 16-task breakdown across 3 phases
 
+### Note System Files (Implementation Agent)
+- `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/1--Implement_Agent/Note_Creation_Instructions.md` - ✅ EXISTS - Instructions for creating addition/change notes
+- `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/2--Add_or_Change/Pending_Notes.md` - ✅ EXISTS - Tracking file for pending notes
+
+### Note System Files (Update Agent)
+- `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/3--Update_Agent/Note_Incorporation_Instructions.md` - ✅ EXISTS - Instructions for update agent to process notes
+- `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/3--Update_Agent/Task_List_Update_Instructions.md` - ✅ EXISTS - Complete workflow for update agent
+
 ### Output Files (To Be Created)
-- `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/Planning_Project_Instructions.md` - ⚠️ TO BE CREATED (Task 8) - Final output document
+- `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/1--Implement_Agent/Planning_Project_Instructions.md` - ⚠️ TO BE CREATED (Task 8) - Final output document
 
 ### Project Standards Files
 - `/Users/chrishamlin/CodingProjects/File_System/CLAUDE.md` - ✅ EXISTS - Quality standards and working principles
@@ -85,14 +93,14 @@ Project just initiated. First agent is setting up workflow documentation (Agent_
 ### Important Notes About Filepaths
 - All paths are absolute from project root: `/Users/chrishamlin/CodingProjects/File_System/`
 - Files marked with ⚠️ TO BE CREATED will be created during implementation phases
-- New_Project_Setup_Files.md is the master specification - read it thoroughly before starting work
+- Project_Spec.md is the master specification - read it thoroughly before starting work
 - Task_Subtask_List.md contains all 16 tasks with detailed action items
 
 ---
 
 ## 4. File Descriptions
 
-### `/Users/chrishamlin/CodingProjects/File_System/New_Project_Setup_Files.md`
+### `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/1--Implement_Agent/Project_Spec.md`
 **Purpose:** Master specification document that provides complete instructions for creating Planning_Project_Instructions.md
 **Status:** EXISTS - Complete specification document
 **Contents:**
@@ -108,7 +116,7 @@ Project just initiated. First agent is setting up workflow documentation (Agent_
 - Document Dependency Chain (Summary → PRD → Architecture → Specification → Task List)
 **Update frequency:** Will be updated in Phase 2 (Tasks 4-7) with research findings
 
-### `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/New_Project_Prompt_(alter_template_each_project).md`
+### `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/4--Startup_Agent/File_System_Init.md`
 **Purpose:** Initial prompt file that provides quick start instructions for kicking off this project
 **Status:** EXISTS - Initialization guide
 **Contents:**
@@ -118,7 +126,7 @@ Project just initiated. First agent is setting up workflow documentation (Agent_
 - Workflow initialization steps
 **Update frequency:** Static - not updated during project
 
-### `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/Agent_Handoff/Agent_Handoff.md`
+### `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/1--Implement_Agent/Agent_Handoff.md`
 **Purpose:** Comprehensive context documentation for agent handoffs between sessions
 **Status:** ACTIVE - Updated at end of each agent session
 **Contents:**
@@ -136,7 +144,7 @@ Project just initiated. First agent is setting up workflow documentation (Agent_
 **Contents:**
 - 16 tasks organized into 3 phases
 - Phase 1: Research Phase (Tasks 1-3 - PRD, Architecture, Specification research)
-- Phase 2: Implement Research into New_Project_Setup_Files.md (Tasks 4-7)
+- Phase 2: Implement Research into Project_Spec.md (Tasks 4-7)
 - Phase 3: Create Planning_Project_Instructions.md (Tasks 8-16)
 - Each task includes: Description, Actions/Subtasks, Estimated tokens, Dependencies, Status
 - Granularity guidelines (90-100k token max per task)
@@ -148,7 +156,7 @@ Project just initiated. First agent is setting up workflow documentation (Agent_
 - Dependency Ordering rules
 **Update frequency:** Task checkboxes updated as work progresses; task descriptions remain static
 
-### `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/Planning_Project_Instructions.md`
+### `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/1--Implement_Agent/Planning_Project_Instructions.md`
 **Purpose:** Final output document that transforms agents into project planning experts
 **Status:** TO BE CREATED - Will be created in Task 8 (Phase 3)
 **Contents (when created):**
@@ -171,11 +179,58 @@ Project just initiated. First agent is setting up workflow documentation (Agent_
 - Efficient file editing strategy
 **Update frequency:** Static for this project - provides standards to follow
 
+### `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/1--Implement_Agent/Note_Creation_Instructions.md`
+**Purpose:** Complete instructions for implementation agents to create addition/change notes during project implementation
+**Status:** EXISTS - Active instruction document
+**Contents:**
+- Note system overview and workflow
+- Note type distinction (Addition vs Change notes)
+- File naming conventions and locations
+- Required contents for each note (Description, Reasoning, Conflicts, Implementation Point)
+- Important rules and quality standards
+**When to read:** Only when user requests adding or changing something in the project
+**Update frequency:** Static - foundational instruction document
+
+### `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/2--Add_or_Change/Pending_Notes.md`
+**Purpose:** Shared tracking file where implementation agents add note summaries and update agents remove them after incorporation
+**Status:** EXISTS - Active tracking file
+**Contents:**
+- Entry format and examples
+- Current pending addition notes
+- Current pending change notes
+- File maintenance instructions for both agent types
+**Update frequency:** Updated by implementation agents when creating notes; updated by update agents when incorporating notes
+
+### `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/3--Update_Agent/Note_Incorporation_Instructions.md`
+**Purpose:** Context and guidance for update agents to understand and process addition/change notes created by implementation agents
+**Status:** EXISTS - Update agent instruction document
+**Contents:**
+- Understanding note types, structure, and quality expectations
+- Note file locations and naming conventions
+- How to use Pending_Notes.md
+- Implementation agent context (for reference)
+- Update agent responsibilities summary
+**Audience:** Update agents only (not for implementation agents)
+**Update frequency:** Static - foundational instruction document
+
+### `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/3--Update_Agent/Task_List_Update_Instructions.md`
+**Purpose:** Complete workflow instructions for update agents to incorporate addition/change notes into Task_Subtask_List.md
+**Status:** EXISTS - Update agent primary workflow guide
+**Contents:**
+- Step 1: Check for contradictions and resolve conflicts
+- Step 2: Incorporate notes with proper dependency ordering
+- Priority level decision framework (Immediate/High/Low)
+- Special cases and edge cases
+- Workflow summary checklist
+**Audience:** Update agents only (not for implementation agents)
+**Update frequency:** Static - foundational instruction document
+
 ### Important Notes
-- **Source of Truth:** New_Project_Setup_Files.md is the master specification
+- **Source of Truth:** Project_Spec.md is the master specification
 - **Task Guidance:** Task_Subtask_List.md provides all implementation details
 - **Handoff Context:** Agent_Handoff.md provides current state and next actions
 - **Quality Standards:** CLAUDE.md sets the bar for work quality
+- **Addition/Change Note System:** If the user requests adding or changing something during your work, you MUST use the note creation system (see Note_Creation_Instructions.md) rather than directly modifying Task_Subtask_List.md yourself. See Section 6 for complete details.
 
 ---
 
@@ -278,7 +333,7 @@ Before handing off to another agent or ending your session:
    - Perform 12 sequential thinking thoughts to thoroughly review your completed work
    - Systematically check for gaps in your implementation
    - Verify all subtasks are complete and correct
-   - Validate your work against the specifications in New_Project_Setup_Files.md
+   - Validate your work against the specifications in Project_Spec.md
    - Confirm documentation is thorough and accurate
    - **Skip this step ONLY if:** You're over 175k tokens or 87.5% of context window used
    - **Important:** Most agents will have 100k+ tokens available after completing work - verification is required in the vast majority of cases
@@ -303,9 +358,9 @@ Before handing off to another agent or ending your session:
 
 When starting a new session:
 
-1. **Read `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/Agent_Handoff/Agent_Handoff.md` (this file) completely** - This provides current context and tells you what to do next
+1. **Read `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/1--Implement_Agent/Agent_Handoff.md` (this file) completely** - This provides current context and tells you what to do next
 2. **Read `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/Task_Subtask_List.md`** - This shows what's done and what's next, with detailed task breakdown
-3. **Read `/Users/chrishamlin/CodingProjects/File_System/New_Project_Setup_Files.md` (MAIN SPECIFICATION)** - This is your source of truth for the entire project
+3. **Read `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/1--Implement_Agent/Project_Spec.md` (MAIN SPECIFICATION)** - This is your source of truth for the entire project
 4. **Review Section 2: Current Progress Notes** (in Agent_Handoff.md) - Focus on "In Progress" and "Next action"
 5. **Check Section 3: Context Filepaths** (in Agent_Handoff.md) - Understand what files exist and their status
 6. **Ask clarifying questions** if anything is unclear
@@ -315,6 +370,36 @@ When starting a new session:
    - "Update Task_Subtask_List.md checkboxes"
    - "Update Agent_Handoff.md documentation"
 8. **Begin work** on the task indicated in "In Progress" section
+
+### Addition/Change Note System - CRITICAL
+
+**When the user requests adding or changing something in the project:**
+
+Do NOT waste context by reading Note_Creation_Instructions.md upfront/when you first read this handoff file. Instead, be aware of WHEN you need to use it:
+
+**When to read Note_Creation_Instructions.md:**
+- The user explicitly requests adding something to the project
+- The user explicitly requests changing something about the project in its current state
+
+**Location:** `/Users/chrishamlin/CodingProjects/File_System/Command_Centre/1--Implement_Agent/Note_Creation_Instructions.md`
+
+**Critical Rules for Task/Subtask List Modifications:**
+
+You are **STRICTLY PROHIBITED** from adding or altering tasks/subtasks in Task_Subtask_List.md UNLESS **BOTH** of these conditions are met:
+1. The user explicitly requested it, AND
+2. The tasks/subtasks you're adding or altering are specifically pertinent to the tasks/subtasks you are handling in your current session
+
+**If these conditions are NOT met:**
+- You MUST read Note_Creation_Instructions.md
+- Follow the note creation workflow documented there
+- Create an addition or change note for the update agent
+- The update agent will incorporate the change under a much more structured and safe workflow
+
+**Why this system exists:**
+- Prevents uncoordinated changes to the master task plan
+- Ensures all additions/changes are reviewed and properly prioritized
+- Maintains proper dependency ordering across the entire project
+- Allows you to capture ideas without interrupting your current work
 
 ### Quality Standards
 
