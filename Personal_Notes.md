@@ -48,5 +48,5 @@ Task/Subtask List:
 
 ## Option (2) Low Level Changes
 
-### READ THIS DOC AND FILL THIS IN (briefly though, this will have a system of comparing and contrasting it to PRD (but not entering it), update notes file, compare and contrast to architecture, update notes file, and then compare and contrast to tech spec and decide how to add in to tech spec, update notes, then lastly run Task/Subtask incorporation flow stated above)
+### READ THIS DOC AND FILL THIS IN (briefly though, this will have a system of comparing and contrasting it to PRD (but not entering it), update notes file, compare and contrast to architecture, update notes file, and then compare and contrast to tech spec and decide how to add in to tech spec, update notes, then lastly run Task/Subtask incorporation flow stated above).
 
